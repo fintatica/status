@@ -1,7 +1,7 @@
 url: https://api.fintatica.com.br/v1/health?api_key=$API_KEY
 status: up
 code: 200
-responseTime: 1130
-lastUpdated: 2026-12-02T18:00:21.332Z
+responseTime: 941
+lastUpdated: 2026-12-03T21:59:00.381Z
 startTime: 2025-09-29T07:31:43.322Z
 generator: Upptime <https://github.com/upptime/upptime>
